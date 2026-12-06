@@ -8,7 +8,7 @@ QwenVL in one pass, render up to a minute of continuous video with native audio.
 [![version](https://img.shields.io/badge/version-2.0.5-brightgreen)](pyproject.toml)
 [![Registry](https://img.shields.io/badge/ComfyUI_Registry-install_from_Manager-8A2BE2)](https://registry.comfy.org/publishers/huchukato/nodes/ltx-director-enhanced)
 [![stars](https://img.shields.io/github/stars/huchukato/ComfyUI-LTX-Director-Enhanced?style=social)](https://github.com/huchukato/ComfyUI-LTX-Director-Enhanced/stargazers)
-[![Join the ForgeHub Discord](https://discord.com/api/guilds/1578889783093231737/widget.png?style=banner2)](https://discord.gg/kFJ26Hvazm)
+[![Discord](https://img.shields.io/discord/1578889783093231737?style=for-the-badge&logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.gg/kFJ26Hvazm) <a href="https://ko-fi.com/S6S21U9QDE"><img src="https://ko-fi.com/img/githubbutton_sm.svg" height="28" alt="ko-fi"></a>
 
 ![LTX Director Enhanced](banner.png)
 
