@@ -6,6 +6,7 @@ from .load_audio_ui import LoadAudioUI
 from .load_video_ui import LoadVideoUI
 from .ltx_director import LTXDirector
 from .ltx_director_guide import LTXDirectorGuide, LTXDirectorCropGuides
+from .ltx_preview import LTXPreviewOverride
 from comfy_api.latest import ComfyExtension, io
 from typing_extensions import override
 
@@ -14,7 +15,8 @@ class PromptRelay(ComfyExtension):
     async def get_node_list(self) -> list[type[io.ComfyNode]]:
         return [
             LTXDirector,
-            LTXDirectorGuide
+            LTXDirectorGuide,
+            LTXPreviewOverride,
         ]
 
 async def comfy_entrypoint() -> PromptRelay:
@@ -30,6 +32,7 @@ NODE_CLASS_MAPPINGS = {
     "LTXDirector": LTXDirector,
     "LTXDirectorGuide": LTXDirectorGuide,
     "LTXDirectorCropGuides": LTXDirectorCropGuides,
+    "LTXPreviewOverride": LTXPreviewOverride,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
@@ -42,6 +45,7 @@ NODE_DISPLAY_NAME_MAPPINGS = {
     "LTXDirector": "LTX Director",
     "LTXDirectorGuide": "LTX Director Guide",
     "LTXDirectorCropGuides": "LTX Director Crop Guides",
+    "LTXPreviewOverride": "LTX Live Preview",
 }
 
 WEB_DIRECTORY = "./js"

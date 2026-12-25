@@ -1,3 +1,16 @@
+## 2.1.0
+
+**LTX Live Preview node** — `LTXPreviewOverride` attaches to the model before
+the sampler and renders the full shot in an in-node player while denoising
+replaces `ModelPreviewOverrideKJ`. Attach a `taeltx_2` VAE (auto-loaded from
+`vae_approx` when the input is left unconnected) for true-colour TAEHV decode,
+or run with no VAE at all for a zero-setup Latent2RGB preview. `source_fps`
+sets the clip frame rate so playback keeps the shot's real duration;
+`preview_fps`, `max_resolution`, `every_n_steps` and `max_preview_overhead`
+bound the preview's cost. LTX keyframe-conditioning tokens are excluded
+from the preview strip.
+
+
 ## 2.0.5
 
 **In-node QwenVL prompt enhance** — the director can rewrite each segment's
