@@ -49,7 +49,7 @@ class LTXPreviewOverride(io.ComfyNode):
         return io.Schema(
             node_id="LTXPreviewOverride",
             display_name="LTX Live Preview",
-            category="WhatDreamsCost",
+            category="LTX Director",
             description=(
                 "Live preview of the full LTX shot while sampling, rendered in this node. "
                 "Attach a taeltx_2 VAE for true-colour decode; left unconnected it is auto-loaded "

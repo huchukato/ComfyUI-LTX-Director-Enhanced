@@ -1089,7 +1089,7 @@ class LTXDirector(io.ComfyNode):
         return io.Schema(
             node_id="LTXDirector",
             display_name="LTX Director",
-            category="WhatDreamsCost",
+            category="LTX Director",
             description=(
                 "Same as Prompt Relay Encode, but local prompts and segment lengths are edited "
                 "visually as draggable blocks on a timeline. The duration_frames input only sets the "

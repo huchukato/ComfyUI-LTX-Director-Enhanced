@@ -1,3 +1,11 @@
+## 2.1.2
+
+Node category renamed `WhatDreamsCost` → `LTX Director` on all nodes (leftover
+from the upstream fork). Includes the 2.1.1 preview fix: `LTXPreviewOverride`
+accepts any `taeltx*` file (2.x / 2.5) from `vae_approx` when its VAE input is
+left unconnected.
+
+
 ## 2.1.0
 
 **LTX Live Preview node** — `LTXPreviewOverride` attaches to the model before
