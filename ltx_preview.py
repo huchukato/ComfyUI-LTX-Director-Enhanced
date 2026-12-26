@@ -19,7 +19,7 @@ def _load_default_taeltx():
     global _DEFAULT_TAELTX
     if _DEFAULT_TAELTX is not None:
         return _DEFAULT_TAELTX
-    name = next((fn for fn in folder_paths.get_filename_list("vae_approx") if fn.startswith("taeltx_2")), None)
+    name = next((fn for fn in folder_paths.get_filename_list("vae_approx") if fn.lower().startswith("taeltx")), None)
     path = folder_paths.get_full_path("vae_approx", name) if name else None
     if not path:
         return None
